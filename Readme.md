@@ -57,8 +57,8 @@ assertThat(first, isVerticalCenter())
 //assertThat(first, hasWidth(of:150))
 //assertThat(first, hasHeight(of:44))
 
-assertThat(second, hasSameWidthAs(first))
-assertThat(second, hasSameHeightAs(first))
+assertThat(second, hasSameWidth(first))
+assertThat(second, hasSameHeight(first))
 assertThat(second, isVerticalCenter())
 assertThat(second, isPinned(.top, toView: first, gap: 20))
 
